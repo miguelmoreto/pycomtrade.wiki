@@ -4,4 +4,15 @@ Welcome to the pycomtrade documentation page!
 
 This is a work in progress...
 
-# Usage instructions
+## Data structure
+
+To do.
+
+## Usage instructions
+
+To do.
+
+### Reading a COMTRADE file
+
+To do.
+
